@@ -1,0 +1,12 @@
+https://name: Runner Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check Runner
+        run: echo "GitHub Runner is working!".com/THEOYS123/Ax-Edit/actions/runs/52801515258/job/163439913835
